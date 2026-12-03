@@ -1,0 +1,18 @@
+{
+  "handle": "@upperbbu_",
+  "notes": [
+    { "cover": {
+        "meme": "memes/cover.jpg",
+        "bubble": "통장에 그냥<br>넣어만 뒀는데..?",
+        "title": "예금 4% 다시 나옴,<br>지금 갈아탈까?",
+        "labels": ["은행 4%대 예금 + 갈아탈지 계산법;", "만기 앞둔 사람은 무조건 저장 📌"]
+    } },
+    { "html": "<p>기준금리 올랐잖아<br>그래서 예금 금리도 따라 오르는 중</p><p><span class=\"box\">국민 1년 미만 예금 3.25% → 3.40%</span><br><span class=\"box\">우리 1년 이하 예적금 최대 +0.25%p</span></p><p>은행에 <span class=\"em\">연 4%대 예금</span>이<br>다시 나오기 시작했음✨</p>{{meme:01.jpg|우와아앙}}" },
+    { "html": "<p>지금 나와있는 4%대 (1년 만기)</p><p><span class=\"box\">부산 온리원 주거래 우대 최고 4.20%</span><br><span class=\"box\">SC제일 e-그린세이브 최고 4.15%</span><br><span class=\"box\">경남 The든든(시즌2) 최고 4.10%</span><br><span class=\"box\">수협 Sh첫만남우대 최고 4.01%</span><br><span class=\"box\">신한 슈퍼SOL 웰컴(2차 특판) 최고 4.00%</span><br><span class=\"box\">우리 모니모 은하 최고 4.00%</span></p><p class=\"small\">11/30 보도 기준 · 금리는 수시로 바뀌니 가입 전 앱에서 확인</p>" },
+    { "html": "<p>근데 '최고'에 속으면 안 됨</p><p><span class=\"box\">신한도 기본은 3.6%</span><br><span class=\"box\">급여이체 같은 조건 채워야 4%</span></p><p>가입 전에 이거 3개만 보기<br><b>① 우대 조건 ② 1인 한도 ③ 진짜 받을 금리</b></p>{{meme:02.jpg|두뇌 풀가동}}" },
+    { "html": "<p>1,000만원 1년 넣으면 얼마 차이냐면</p><p><span class=\"box\">연 3% → 이자 30만 (세후 약 25만)</span><br><span class=\"box\">연 4% → 이자 40만 (세후 약 34만)</span></p><p>세금 떼고도 <span class=\"em\">1년에 8만원 넘게</span> 차이남</p><p class=\"small\">이자소득세 15.4% 뺀 금액</p>" },
+    { "html": "<p>그럼 원래 예금 깨고 옮길까?</p><p><span class=\"box\">3개월 안 됐으면 → 옮기면 이득일 수도</span><br><span class=\"box\">6개월 넘었으면 → 오히려 손해일 수도</span></p><p>깨면 약속한 금리를 안 주거든<br>내 예금 <b>중도해지 금리</b>부터 확인하기</p>{{meme:03.jpg|안돼… 돼!}}" },
+    { "html": "<p>그래서 지금 할 수 있는 거</p><p><span class=\"box\">① 은행연합회 소비자포털에서 금리 비교</span><br><span class=\"box\">② 6개월 + 12개월로 나눠서 넣기</span><br><span class=\"box\">③ 안 쓸 돈은 파킹통장에 두고 특판 대기</span></p><p>금리가 더 오르면<br>6개월짜리를 더 높은 금리로 다시 넣으면 됨🙌</p>" },
+    { "html": "<p>정리하면</p><p><span class=\"box\">은행 예금 연 4%대 다시 나옴</span><br><span class=\"box\">'최고 금리' 조건 꼭 확인</span><br><span class=\"box\">가입 3개월 안이면 갈아타기 고민</span></p><p>예금 만기 다가오는 사람<br>저장해뒀다가 꺼내보기📌</p>{{meme:05.jpg|자세한 설명은 생략}}" }
+  ]
+}
