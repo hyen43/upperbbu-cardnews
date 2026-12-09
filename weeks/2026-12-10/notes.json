@@ -1,0 +1,18 @@
+{
+  "handle": "@upperbbu_",
+  "notes": [
+    { "cover": {
+        "meme": "memes/cover.jpg",
+        "bubble": "올해 연말정산<br>또 토해내는 거 아냐..?",
+        "title": "연말정산 12월 숙제,<br>카드 vs 연금",
+        "labels": ["12월 31일 지나면 올해 몫은 끝;", "직장인 부부는 무조건 저장 📌"]
+    } },
+    { "html": "<p>연말정산은<br><b>1월 1일~12월 31일</b>에 쓴 돈·넣은 돈으로 계산함</p><p><span class=\"box\">그러니까 12월이 올해 마지막 기회</span><br><span class=\"box\">1월에 서류 챙길 땐 이미 늦음</span></p><p>먼저 홈택스 <span class=\"em\">연말정산 미리보기</span>로<br>내 상황부터 보기</p>{{meme:01.jpg|호옹이}}" },
+    { "html": "<p>카드 공제는 이렇게 돌아감</p><p><span class=\"box\">연봉의 25%까지 쓴 건 공제 0원</span><br><span class=\"box\">넘은 금액부터 신용카드 15%</span><br><span class=\"box\">체크카드·현금영수증은 30%</span></p><p>연봉 5천이면<br><span class=\"em\">1,250만원</span>은 넘게 써야 시작임</p>" },
+    { "html": "<p>그래서 남은 12월 카드는</p><p><span class=\"box\">25% 아직 못 넘었으면 → 혜택 좋은 신용카드</span><br><span class=\"box\">이미 넘었으면 → 체크카드·현금영수증</span></p><p>부부 카드값은 합쳐지지 않음<br><b>각자 25%를 따로</b> 넘겨야 함</p>{{meme:04.jpg|이제부턴 공부뿐}}" },
+    { "html": "<p>연금저축·IRP는 세금을 바로 돌려줌</p><p><span class=\"box\">연금저축 600만 + IRP 합쳐 900만원까지</span><br><span class=\"box\">연봉(총급여) 5,500만 이하 16.5%</span><br><span class=\"box\">5,500만 넘으면 13.2%</span></p><p>900만원 꽉 채우면<br>최대 <span class=\"em\">148만 5천원</span> 돌려받음</p>" },
+    { "html": "<p>똑같이 100만원이면 뭐가 나을까</p><p><span class=\"box\">체크카드 100만원 더 → 세금 약 5만원 줄어듦</span><br><span class=\"box\">연금저축 100만원 → 16만 5천원 돌려받음</span></p><p>근데 연금은 <b>55세까지 묶이는 돈</b><br>중간에 깨면 받은 혜택 토해냄</p><p class=\"small\">연봉 5천·카드 25% 이미 넘긴 경우, 지방소득세 포함 계산</p>{{meme:03.jpg|안돼… 돼!}}" },
+    { "html": "<p>그래서 지금 할 수 있는 거</p><p><span class=\"box\">① 홈택스 미리보기로 카드 25% 넘었는지 확인</span><br><span class=\"box\">② 넘었으면 남은 12월은 체크카드</span><br><span class=\"box\">③ 오래 묵힐 여윳돈은 연금저축·IRP에</span></p><p>연금 입금은 31일 말고<br><b>12월 중순까지</b> 끝내는 게 안전함🙌</p>" },
+    { "html": "<p>정리하면</p><p><span class=\"box\">카드는 연봉 25% 넘은 뒤부터 공제</span><br><span class=\"box\">넘었으면 체크카드, 부부는 각자 계산</span><br><span class=\"box\">여윳돈은 연금저축·IRP (900만원까지)</span></p><p>12월 31일 전에<br>저장해뒀다가 꺼내보기📌</p>{{meme:05.jpg|자세한 설명은 생략}}" }
+  ]
+}
