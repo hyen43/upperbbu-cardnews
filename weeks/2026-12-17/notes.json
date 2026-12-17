@@ -1,0 +1,18 @@
+{
+  "handle": "@upperbbu_",
+  "notes": [
+    { "cover": {
+        "meme": "memes/cover.jpg",
+        "bubble": "축의금으로 집 보탰는데<br>그게 증여라고..?",
+        "title": "결혼 축의금,<br>누구 돈일까?",
+        "labels": ["부모님 손님이 낸 돈은 부모님 거래;", "결혼 앞둔 사람은 무조건 저장 📌"]
+    } },
+    { "html": "<p>축의금 자체엔<br>원래 세금 안 붙음</p><p><span class=\"box\">근데 '누구 손님이 낸 돈'인지로</span><br><span class=\"box\">돈 주인이 갈림</span></p><p>이걸 모르고 쓰면<br><span class=\"em\">증여</span>가 될 수 있음</p>{{meme:01.jpg|두뇌 풀가동}}" },
+    { "html": "<p>세법은 이렇게 봄</p><p><span class=\"box\">신랑신부 친구·직장 동료가 낸 돈 → 우리 돈</span><br><span class=\"box\">부모님 지인이 낸 돈 → 부모님 돈</span></p><p>그래서 부모님 손님 축의금을<br>우리가 받으면 <b>부모님한테 증여받은 걸로</b><br>볼 수 있음</p>" },
+    { "html": "<p>특히 조심할 때는</p><p><span class=\"box\">축의금으로 집 살 때</span><br><span class=\"box\">전세 보증금 낼 때</span></p><p>돈 어디서 났는지 물어볼 때<br>증명할 게 있어야 함<br><b>방명록·축의금 장부·입금 내역</b> 꼭 남기기</p>{{meme:02.jpg|안돼… 돼!}}" },
+    { "html": "<p>근데 너무 겁먹진 말기</p><p><span class=\"box\">부모님께 받는 돈, 10년간 5천만원 세금 0원</span><br><span class=\"box\">혼인신고 전후 2년 안이면 1억 더</span></p><p>자녀 1명당 <span class=\"em\">1억 5천만원</span>,<br>부부 합치면 최대 <span class=\"em\">3억</span>까지 세금 없음</p>{{meme:03.jpg|우와아앙}}" },
+    { "html": "<p>대신 이건 알아둬야 함⚠️</p><p><span class=\"box\">세금 0원이어도 증여 신고는 해야 함</span><br><span class=\"box\">받은 달 말일부터 3개월 안에</span><br><span class=\"box\">10년 안에 받은 돈은 합쳐서 계산</span><br><span class=\"box\">혼인·출산 공제는 합쳐서 1억까지</span></p>" },
+    { "html": "<p>그래서 지금 할 수 있는 거</p><p><span class=\"box\">① 방명록·축의금 장부 버리지 말기</span><br><span class=\"box\">② 부모님 손님 몫 받으면 증여 신고</span><br><span class=\"box\">③ 집 살 때 축의금 몫 따로 정리</span></p><p>금액 크면 신고 전에<br>세무사한테 한 번 물어보기🙌</p>{{meme:04.jpg|이제부턴 공부뿐}}" },
+    { "html": "<p>정리하면</p><p><span class=\"box\">우리 손님 축의금 = 우리 돈</span><br><span class=\"box\">부모님 손님 축의금 = 부모님 돈</span><br><span class=\"box\">부모님 지원은 1인당 1억 5천까지 세금 0원</span></p><p>결혼 준비하는 친구한테<br>공유해주기📌</p>{{meme:05.jpg|자세한 설명은 생략}}" }
+  ]
+}
