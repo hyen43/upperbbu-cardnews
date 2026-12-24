@@ -1,0 +1,18 @@
+{
+  "handle": "@upperbbu_",
+  "notes": [
+    { "cover": {
+        "meme": "memes/cover.jpg",
+        "bubble": "맞벌이 월 1천인데<br>공공임대가 된다고..?",
+        "title": "내년부터 바뀌는<br>신혼부부 집 지원",
+        "labels": ["보편형 임대 · 버팀목 4억 · 청년 39세;", "무주택 부부는 무조건 저장 📌"]
+    } },
+    { "html": "<p>정부가 12/22에<br>'3대 민생 프로젝트'를 발표했음</p><p><span class=\"box\">내년 주거 지원에만 35조</span><br><span class=\"box\">혜택 받는 집 251만 가구</span></p><p>그중 신혼부부한테<br>바로 와닿는 <span class=\"em\">3가지</span>만 정리함</p>{{meme:01.jpg|호옹이}}" },
+    { "html": "<p>① 보편형 임대주택 (새로 생김)</p><p><span class=\"box\">중위소득 200% 이하면 신청 가능</span><br><span class=\"box\">2인 가구 월 840만 · 3인 1,072만</span><br><span class=\"box\">자산 5억 1천 이하 · 무주택</span></p><p>맞벌이 신혼부부는 기준을 더 넓혀서<br><span class=\"em\">월 1천 버는 맞벌이 신혼</span>도 들어갈 수 있음</p>" },
+    { "html": "<p>보편형 임대는 이렇게 삶</p><p><span class=\"box\">임대료 주변 시세의 80~90%</span><br><span class=\"box\">기본 8년 + 자녀 1명당 4년 더</span><br><span class=\"box\">살다가 소득 넘어도 안 나가도 됨</span></p><p>내년 3만 가구부터, 추첨으로 뽑고<br>절반 이상은 만 19~39세 청년 먼저</p>{{meme:02.jpg|두뇌 풀가동}}" },
+    { "html": "<p>② 버팀목 전세대출 되는 집이 넓어짐</p><p><span class=\"box\">수도권 보증금 3억 → 4억 집까지</span><br><span class=\"box\">지방 2억 → 3억 집까지</span></p><p>소득 조건은 그대로<br><b>부부합산 연 5천 이하 · 순자산 3억 4,500 이하</b></p>" },
+    { "html": "<p>③ 청년 전세·월세대출 나이 확대</p><p><span class=\"box\">만 34세 → 만 39세까지</span><br><span class=\"box\">청년 월세대출 보증금 6,500만 → 1억 집까지</span></p><p>30대 후반 신혼부부도<br>청년 대출 볼 수 있게 됨<br>대신 <b>대출 한도는 그대로</b></p>{{meme:03.jpg|안돼… 돼!}}" },
+    { "html": "<p>그래서 지금 할 수 있는 거</p><p><span class=\"box\">① 우리 부부 월 소득·순자산 계산해두기</span><br><span class=\"box\">② 1월 중순 LH 빈집 임대 첫 모집 체크</span><br><span class=\"box\">③ 보편형 임대 모집 공고 알림 걸어두기</span></p><p class=\"small\">LH 빈집 임대: 3개월 넘게 빈 집, 무주택이면 소득·자산 안 봄<br>항목마다 시행 시기가 달라서 공고 꼭 확인</p>{{meme:04.jpg|이제부턴 공부뿐}}" },
+    { "html": "<p>정리하면</p><p><span class=\"box\">맞벌이 신혼도 보편형 공공임대 가능</span><br><span class=\"box\">버팀목 전세대출 수도권 4억 집까지</span><br><span class=\"box\">청년 전세·월세대출 만 39세까지</span></p><p>집 알아보는 친구한테<br>공유해주기📌</p>{{meme:05.jpg|자세한 설명은 생략}}" }
+  ]
+}
