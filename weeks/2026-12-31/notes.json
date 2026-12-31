@@ -1,0 +1,18 @@
+{
+  "handle": "@upperbbu_",
+  "notes": [
+    { "cover": {
+        "meme": "memes/cover.jpg",
+        "bubble": "소득·자산 안 본다고..?",
+        "title": "시세 90%로 8년 사는<br>든든전세 900가구",
+        "labels": ["1/8 마감 · 무주택이면 신청 가능", "전세 찾는 부부는 저장 📌"]
+    } },
+    { "html": "<p>HUG가 올해 마지막<br>든든전세주택 입주자를 모집함</p><p><span class=\"box\">이번 공급 900가구 (역대 최대)</span><br><span class=\"box\">서울·인천·부천 + 부산</span></p><p>전세 알아보는 중이면<br><span class=\"em\">1/8까지</span> 한 번 넣어볼 만함</p>{{meme:01.jpg|두뇌 풀가동}}" },
+    { "html": "<p>든든전세가 뭐냐면</p><p><span class=\"box\">집주인이 전세금 못 돌려준 집</span><br><span class=\"box\">→ HUG가 대신 갚고 사들임</span><br><span class=\"box\">→ 그 집을 공공 전세로 다시 빌려줌</span></p><p>집주인이 <b>HUG</b>라서<br>보증금 떼일 걱정이 적음</p>" },
+    { "html": "<p>조건이 꽤 좋음</p><p><span class=\"box\">보증금 주변 시세의 90% 이하</span><br><span class=\"box\">최장 8년까지 거주</span></p><p>전셋값 오르는 와중에<br><span class=\"em\">8년 동안 이사 걱정 덜 하는 거</span>가 큼</p>{{meme:02.jpg|우와아앙}}" },
+    { "html": "<p>신청 자격은 딱 하나</p><p><span class=\"box\">무주택 세대구성원</span><br><span class=\"box\">나이·소득·자산 제한 없음</span></p><p>맞벌이라 공공임대 다 떨어졌던<br>부부도 <span class=\"em\">신청 가능</span></p>{{meme:03.jpg|안돼… 돼!}}" },
+    { "html": "<p>일정 정리</p><p><span class=\"box\">신청 12/30 ~ 1/8</span><br><span class=\"box\">HUG 안심전세포털 온라인 신청</span><br><span class=\"box\">자격 검증 후 3/24 당첨 발표</span></p><p>발표가 3월이라<br>전세 만기 맞춰서 계산해보기</p>" },
+    { "html": "<p>그래서 지금 할 수 있는 거</p><p><span class=\"box\">① 안심전세포털에서 공고·주택 목록 보기</span><br><span class=\"box\">② 출퇴근 되는 동네 집만 골라두기</span><br><span class=\"box\">③ 1/8 전에 신청 끝내기</span></p><p class=\"small\">선정 방식·주택별 보증금은 공고문에서 꼭 확인</p>{{meme:04.jpg|이제부턴 공부뿐}}" },
+    { "html": "<p>정리하면</p><p><span class=\"box\">HUG 든든전세 900가구, 1/8 마감</span><br><span class=\"box\">시세 90% 이하로 최장 8년</span><br><span class=\"box\">무주택이면 소득·자산 안 봄</span></p><p>전세 찾는 친구한테<br>공유해주기📌</p>{{meme:05.jpg|자세한 설명은 생략}}" }
+  ]
+}
